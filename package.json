@@ -1,5 +1,5 @@
 {
-  "name": "mcp-security-audit",
+  "name": "@iflow-mcp/mcp-security-audit",
   "version": "1.0.4",
   "description": "Audit your package.json dependencies",
   "author": {
